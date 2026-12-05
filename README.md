@@ -4,4 +4,4 @@ Mapa publico y tablero diario de la campana Aqui cruza la vida de CORPORINOQUIA 
 
 Mapa y tablero: https://heiler-martin.github.io/aqui-cruza-la-vida/
 
-Cita: Ricaurte Avella, H. M. (2026). Registros ciudadanos de fauna silvestre en las vias de la jurisdiccion de CORPORINOQUIA, campana Aqui cruza la vida [Conjunto de datos]. Yopal, Casanare.
+Cita: Ricaurte Avella, H. M. (2026). Registros ciudadanos de fauna silvestre en las vías de la jurisdicción de CORPORINOQUIA, campaña Aquí cruza la vida [Conjunto de datos]. Yopal, Casanare.
