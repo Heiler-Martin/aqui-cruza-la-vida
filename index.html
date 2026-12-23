@@ -6,11 +6,18 @@
 *{box-sizing:border-box}body{font-family:'Montserrat',Arial,Helvetica,sans-serif;margin:0;color:var(--tinta);background:var(--crema)}
 .topbar{background:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 24px;border-bottom:1px solid var(--borde);flex-wrap:wrap}
 .topbar .lc{height:44px}.topbar .dep,.topbar .lct{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy)}
-header{background:var(--verdeosc);color:#fff;padding:26px 24px 22px}
-header .hd{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-header img{height:86px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
-header h1{margin:0;font-size:26px;font-weight:800;line-height:1.25}
-header .sub{margin:7px 0 0;font-size:12.5px;color:#CBDCD2;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+header{position:relative;background:linear-gradient(100deg,#0E3B3A 0%,#124B4A 45%,#1C6A5C 100%);color:#fff;overflow:hidden}
+header .hd{max-width:1148px;margin:0 auto;display:flex;align-items:stretch}
+header .marca{position:relative;flex:0 0 auto;display:flex;align-items:center;padding:34px 78px 34px 24px}
+header .marca::before,header .marca::after{content:"";position:absolute;top:0;bottom:0;right:0;left:-100vw;clip-path:polygon(0 0,100% 0,calc(100% - 44px) 100%,0 100%)}
+header .marca::before{background:var(--ama)}header .marca::after{background:#FFFDF6;right:12px}
+header .marca img{position:relative;z-index:1;height:196px;width:auto;display:block}
+header .txt{flex:1;min-width:0;padding:38px 24px 36px 40px;display:flex;flex-direction:column;justify-content:center}
+header h1{margin:0;font-size:44px;font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+header .bajada{margin:12px 0 0;font-size:20px;font-weight:400;color:var(--ama)}
+header .cred{margin:30px 0 0;display:grid;gap:10px}
+header .cred div{font-size:13px;line-height:1.35}
+header .cred dt{display:inline;margin-right:8px;color:#A9CBBD;font-weight:400}header .cred dd{display:inline;margin:0;font-weight:600;color:#fff}
 .franja{height:14px;background:repeating-linear-gradient(135deg,var(--ama) 0 26px,#1C1C1C 26px 52px)}
 main{max-width:1100px;margin:0 auto;padding:18px 24px 8px}
 .meta{font-size:12.5px;color:var(--gris);margin:10px 0 4px}
@@ -40,11 +47,11 @@ tbody tr:nth-child(even){background:#FBF8F0}tbody tr:last-child td{border-bottom
 .reporta p{flex:1;min-width:240px;margin:0;color:#1C1C1C;font-weight:500}
 footer{background:var(--verdeosc);color:#D7E3DC;font-size:12px;line-height:1.7;padding:26px 24px;margin-top:36px;text-align:center}
 footer .lfb{height:52px;display:block;margin:0 auto 12px}footer a{color:#fff}
-@media(max-width:600px){#mapa{height:340px}header img{height:62px}header h1{font-size:20px}.topbar{padding:10px 16px}main{padding:14px 16px 8px}}</style></head>
+@media(max-width:600px){#mapa{height:340px}header .hd{display:block}header .marca{justify-content:center;padding:16px 16px 24px}header .marca::before,header .marca::after{left:-16px;right:-16px;clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),0 100%)}header .marca::after{right:-16px;bottom:8px}header .marca img{height:140px}header .txt{padding:22px 16px 28px}header h1{font-size:31px}header .bajada{font-size:17px}header .cred{margin-top:24px}header .cred dt,header .cred dd{display:block}.topbar{padding:10px 16px}main{padding:14px 16px 8px}}</style></head>
 <body><div class="topbar"><img src="img/logo_corporinoquia_h.png" alt="CORPORINOQUIA" class="lc"><span class="dep">Subdirección de Control y Calidad Ambiental</span></div>
-<header><div class="hd"><img src="img/logo_aqui_cruza_la_vida.png" alt="Aqui cruza la vida"><div><h1>Reportes ciudadanos de fauna en vías: mapa y tablero diario</h1><p class="sub">Campaña Aquí cruza la vida &middot; Sistema de Monitoreo de Fauna en Vías</p><p class="sub dir">CORPORINOQUIA &middot; Directora General: Diana Carolina Mariño Mondragón</p><p class="sub dir">Subdirector de Control y Calidad Ambiental: Heiler Martin Ricaurte Avella</p></div></div></header>
+<header><div class="hd"><div class="marca"><img src="img/logo_aqui_cruza_la_vida.png" alt="Aquí cruza la vida"></div><div class="txt"><h1>Reportes ciudadanos de fauna en vías</h1><p class="bajada">Mapa y tablero diario</p><dl class="cred"><div><dt>Directora General</dt><dd>Diana Carolina Mariño Mondragón</dd></div><div><dt>Subdirector de Control y Calidad Ambiental</dt><dd>Heiler Martin Ricaurte Avella</dd></div></dl></div></div></header>
 <div class="franja" aria-hidden="true"></div><main>
-<p class="meta">Corte: 2026-12-23 17:00. Se publican únicamente registros validados con protocolo técnico de identificación, sin datos personales. Los registros de animales domésticos, duplicados y rechazados no cuentan.</p>
+<p class="meta">Corte: 2026-12-23 17:03. Se publican únicamente registros validados con protocolo técnico de identificación, sin datos personales. Los registros de animales domésticos, duplicados y rechazados no cuentan.</p>
 <h2>Cifras</h2><div class="cards"><div class="card" style="border-top-color:#618633"><div class="num">14</div><div class="lbl">Registros publicados (validados)</div></div><div class="card" style="border-top-color:#00A7BD"><div class="num">0</div><div class="lbl">Nuevos en 24 h</div></div><div class="card" style="border-top-color:#33368B"><div class="num">1</div><div class="lbl">Nuevos en 7 días</div></div><div class="card" style="border-top-color:#EC7923"><div class="num">7</div><div class="lbl">Heridos o enfermos</div></div><div class="card" style="border-top-color:#EA595B"><div class="num">3</div><div class="lbl">Registros de especies amenazadas</div></div><div class="card" style="border-top-color:#BBCD00"><div class="num">15</div><div class="lbl">Ciudadanos que han reportado</div></div></div>
 <h2>Mapa</h2><div id="mapa"></div>
 <p class="leyenda">Naranja: mamíferos. Verde: reptiles. Azul: aves. Morado: anfibios. Rojo coral: especie amenazada (Res. 0126 de 2024 del MADS). Línea punteada verde oscuro: jurisdicción de CORPORINOQUIA (Ley 1938 de 2018). Líneas verdes delgadas: municipios de la jurisdicción (el nombre aparece al pasar el cursor). Vías: naranja oscuro la red nacional, naranja claro la secundaria y gris la terciaria (fuente: SIG de CORPORINOQUIA). Cuadros: celdas de 1 km con más eventos.</p>
