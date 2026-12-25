@@ -1,0 +1,16 @@
+﻿AQUÍ CRUZA LA VIDA. Datos para medios, corte 25 de diciembre de 2026
+
+Entre el 19 de diciembre y el 25 de diciembre, la ciudadanía reportó 1 animal silvestre en la jurisdicción de CORPORINOQUIA: 1 muerto. En los siete días anteriores fueron 3. Uno pertenece a una especie amenazada en Colombia.
+
+Oso palmero: muerto, Yopal, 24 de diciembre. Código CORPO-FV-2026-00020.
+
+Desde el 4 de noviembre de 2026: 15 registros validados, 5 de animales muertos y 4 de especies amenazadas.
+
+La especie: Oso palmero (Myrmecophaga tridactyla). El más grande de los osos hormigueros. Come hormigas y termitas, y la madre carga la cría en el lomo.
+Estado en Colombia: Vulnerable (Resolución 0126 de 2024, Minambiente). CITES: Apéndice II.
+Rol ecológico: Come hormigas y termitas, y ayuda a regular sus poblaciones. Al escarbar para buscarlas, airea el suelo. Fuente: IFAW, https://www.ifaw.org/au/animals/anteaters
+Por qué cuenta cada animal: En Brasil, un estudio estimó que cada año muere atropellado cerca del 20 % de los osos palmeros que viven junto a las vías. Fuente: Ascensão y Desbiez, 2022, https://doi.org/10.1016/j.pecon.2022.05.001
+
+Los reportes ciudadanos no miden toda la mortalidad en las vías: donde no hay reportes puede haber casos que nadie vio.
+
+Fuente: Aquí cruza la vida, CORPORINOQUIA. https://heiler-martin.github.io/aqui-cruza-la-vida/
